@@ -1,66 +1,38 @@
-# 👋 Hi, I’m Mehmet Emin Barutcu
+# Mehmet Emin Barutcu
 
-**AI & ML Engineer • Python Developer • BSc Information Systems Engineering (2026)**  
-I build intelligent, data-driven systems that solve real-world problems — from LLM-powered apps to computer vision and automation pipelines.
+**AI & Data Engineer** · Python · Istanbul, Türkiye
 
-<details>
-<summary>Türkçe</summary>
+I build ML systems end to end: data collection and ETL, model training, HPC experiments and production APIs. I also ship full products solo by running AI coding agents (Claude Code, Codex, Gemini CLI) like a team.
 
-Yapay zekâ, makine öğrenmesi ve veri odaklı sistemler üzerine çalışıyorum. LLM tabanlı uygulamalar (agent/chatbot), bilgisayarlı görü ve veri mühendisliği (ETL/veri ambarı) başlıklarına odaklanıyorum. Ayrıca e‑ticaret operasyonları ve eğitim/mentorluk tarafında deneyimim var.
-</details>
+Currently: AI & Data Forward Deployed Engineer, part-time (under NDA).
 
----
+## What I've built
 
-## 🎯 What I do
-- 🤖 Machine Learning & Deep Learning
-- 🧠 LLM apps: agents, chatbots, prompt engineering, LangChain (RAG/LLMOps basics)
-- 🔍 NLP & Computer Vision (exposure + applied projects)
-- 📊 Data engineering: ETL, reporting, data warehousing concepts (smart-city context)
-- ⚡ Automation & scalable pipelines (batching, efficient execution, HPC concepts)
+| Project | What it is | Stack |
+|---|---|---|
+| **DekOnay** (private) | Forgery detection for Turkish bank transfer receipts: PDF forensics plus four-engine OCR voting, served as a Telegram bot, review panel and HTTP API. Measured on 1,164 real receipts from 12 institutions; 1,037 automated tests. | Python, FastAPI, aiogram, pikepdf, RapidOCR, Tesseract, pytest |
+| [Recommendation Systems](https://github.com/Memedem1n/Recommendation-Systems-BlueSense) | Skincare recommendation pipeline: scraping, ingredient normalization, a BERT-based concern classifier trained on 116K examples, and a FastAPI service. 9-scenario sweep on H100 GPUs with SLURM. | PyTorch, Transformers, FastAPI, Selenium, SLURM |
+| [BDD100K Traffic Perception](https://github.com/Memedem1n/bdd100k-traffic-perception) | Object detection and drivable-area segmentation with YOLO11, video overlays and a Streamlit panel. Drivable-area mIoU 0.76, detection mAP50 0.51. | Ultralytics YOLO11, OpenCV, CUDA, Streamlit |
+| **Codex Company** (private) | A CLI that runs OpenAI Codex like a software company: a CEO agent plus 20+ specialist roles, with decisions tracked in Git. | Python, Codex CLI, YAML |
 
-## 🛠 Tech focus
-- **Languages:** Python, SQL
-- **ML/AI:** PyTorch, TensorFlow, scikit-learn, OpenCV, NumPy, pandas
-- **Apps:** Streamlit, Tkinter/CustomTkinter
-- **Integration:** REST APIs, automation pipelines
-- **Tools:** Git, Excel, Canva
+Built solo with AI agents: [Ridesharing SuperApp](https://github.com/Memedem1n/ridesharing-app) (Flutter, NestJS, PostgreSQL), [Sparse Ride](https://github.com/Memedem1n/projectnext) (Next.js, Prisma, Supabase), [Yoliva](https://github.com/Memedem1n/Yoliva-V2) (SwiftUI), [Scraper Lens](https://github.com/Memedem1n/trendyol-hepsiburada-product-scraper-dashboard) (Python, JavaScript).
 
-## 💼 Experience (highlights)
-- **BlueSense** — AI & ML Engineer / AI Team Lead (Oct 2025–Present); AI & ML Intern (Jul 2025–Oct 2025)
-- **Istanbul Metropolitan Municipality (Smart City Directorate)** — Software & Data Engineering Intern (Jul 2024–Sep 2024)
-- **Likya Ofis Bilgisayar** — Software Engineering Intern (Volunteer) (Jun 2024–Aug 2024)
-- **Barutcu Ltd** — Founder & E-commerce Consultant (Nov 2023–Present)
-- **BayAffluence** — Instructor (Nov 2022–Jul 2025)
+## Stack
 
-## 🚀 Featured projects
-- **Kooperatif Yönetim Paneli** — member/payments/assets tracking dashboard (Vite + React; optional Supabase sync) → [kooperatif-panel](https://github.com/Memedem1n/kooperatif-panel)
-- **AHP + TOPSIS Car Recommender** — Streamlit decision-support app using an Excel dataset → [ayberkproje](https://github.com/Memedem1n/ayberkproje)
-- **Fruit Fresh/Rotten Detection (YOLO)** — experiments + report assets → [kdsproject](https://github.com/Memedem1n/kdsproject)
-- **Cosmetic Ingredient Normalization Pipeline** — BERT/Transformers + fuzzy/embedding matching (HPC-ready workflow)
-- **Sephora Scraper (GUI)** — HTML scraper + structured product/variation generation (BeautifulSoup + pandas)
-- **Etsy Profit Calculator (GUI)** — order/profit tracking with Google Sheets integration
-- **PrintWork CSV → Excel Tool (GUI)** — cleans/processes CSV exports and generates formatted Excel reports
-- **Image Processing Desktop App** — OpenCV/PIL toolkit for common image processing operations
+- **Languages:** Python, SQL, TypeScript
+- **ML / DL:** PyTorch, Hugging Face Transformers, scikit-learn, Ultralytics YOLO, OpenCV, TensorFlow
+- **LLM / NLP:** BERT fine-tuning, LLM workflows, prompt engineering
+- **MLOps:** SLURM / HPC (NVIDIA H100), SSH, Linux, Docker, MLflow, Git
+- **Data / Backend:** FastAPI, PostgreSQL, ETL, data warehousing, pandas, Selenium, Streamlit
+- **AI agents:** Claude Code, OpenAI Codex, Gemini CLI
 
-## 🌟 Recent explorations
-- 🧪 AI‑powered product intelligence (NLP for content analysis + recommendations)
-- 🤖 Custom LLM applications (domain workflows + evaluation loops)
-- 📊 Large‑scale data processing (optimized pipelines)
+## Experience
 
-## 🎓 Certifications
-- Google (2024): AI‑Powered Shopping Ads
-- BTK (2024): Personalized GPTs
-- BTK (2024): Artificial Intelligence and Algorithms
-- BTK (2024): Fundamentals of Entrepreneurship
-- BTK (2024): Leadership
+- **Confidential (NDA)** · AI & Data Forward Deployed Engineer, part-time · Oct 2026 – present
+- **BlueSense** · AI & ML Engineer (Team Lead) · Jul 2025 – Oct 2026
+- **Istanbul Metropolitan Municipality, Smart City** · Software & Data Engineering Intern · 2024
+- **BSc, Information Systems Engineering** · Muğla Sıtkı Koçman University · 2026
 
-## 📫 Connect with me
-- LinkedIn: [linkedin.com/in/mehmeteminbarutcu](https://linkedin.com/in/mehmeteminbarutcu)
-- GitHub: [github.com/Memedem1n](https://github.com/Memedem1n)
-- Email: `barutcumehmetemin34@gmail.com`
+## Contact
 
----
-
-## ⚡ GitHub stats
-![Mehmet Emin Barutcu's GitHub stats](https://github-readme-stats.vercel.app/api?username=Memedem1n&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Memedem1n&layout=compact&theme=tokyonight)
+[LinkedIn](https://www.linkedin.com/in/mehmeteminbarutcu) · barutcumehmetemin34@gmail.com
