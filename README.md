@@ -104,13 +104,13 @@ A repo-first CLI that runs OpenAI Codex like a software company: a CEO agent orc
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Ridesharing SuperApp](https://github.com/Memedem1n/ridesharing-app) | Shared-ride platform covering people, pets, cargo and food delivery, with QR boarding, document verification and real-time chat. | Flutter, Riverpod, NestJS, Prisma, PostgreSQL, Socket.io, Docker |
-| [Sparse Ride](https://github.com/Memedem1n/projectnext) | Vehicle classifieds platform with a six-step listing wizard, visual damage reports, dealer accounts and map integration. | Next.js 16, React 19, TypeScript, Prisma, Supabase, Tailwind CSS |
+| [Ridesharing&nbsp;SuperApp](https://github.com/Memedem1n/ridesharing-app) | Shared-ride platform covering people, pets, cargo and food delivery, with QR boarding, document verification and real-time chat. | Flutter, Riverpod, NestJS, Prisma, PostgreSQL, Socket.io, Docker |
+| [Sparse&nbsp;Ride](https://github.com/Memedem1n/projectnext) | Vehicle classifieds platform with a six-step listing wizard, visual damage reports, dealer accounts and map integration. | Next.js 16, React 19, TypeScript, Prisma, Supabase, Tailwind CSS |
 | [Yoliva](https://github.com/Memedem1n/Yoliva-V2) | Native iOS app for intercity ride sharing: trip search and publishing, boarding QR tickets, a women-only mode and price-bounded fares. | SwiftUI, Keychain, Face ID, GitHub Actions |
-| [Scraper Lens](https://github.com/Memedem1n/trendyol-hepsiburada-product-scraper-dashboard) | Trendyol and Hepsiburada scrapers plus a browser dashboard with a profit engine, filtering, comparison and CSV export. | Python, JavaScript |
+| [Scraper&nbsp;Lens](https://github.com/Memedem1n/trendyol-hepsiburada-product-scraper-dashboard) | Trendyol and Hepsiburada scrapers plus a browser dashboard with a profit engine, filtering, comparison and CSV export. | Python, JavaScript |
 | [DevExit](https://github.com/Memedem1n/DevExit) | Marketplace for buying and selling software projects: listings, offers, an NDA flow, watchlists and chat. | Next.js, Prisma, NextAuth, Tailwind CSS |
-| [EWG Scrapers](https://github.com/Memedem1n/Ewg_Scrapers) | Parallel Selenium scrapers that collect cosmetic product and ingredient data from EWG Skin Deep. | Python, Selenium, pandas |
-| [Facial Age Estimation Benchmark](https://github.com/Memedem1n/aging-prediction-public) | Benchmarking environment for facial age estimation models (MiVOLO v2). | PyTorch, timm, Docker, MLflow |
+| [EWG&nbsp;Scrapers](https://github.com/Memedem1n/Ewg_Scrapers) | Parallel Selenium scrapers that collect cosmetic product and ingredient data from EWG Skin Deep. | Python, Selenium, pandas |
+| [Facial&nbsp;Age&nbsp;Estimation Benchmark](https://github.com/Memedem1n/aging-prediction-public) | Benchmarking environment for facial age estimation models (MiVOLO v2). | PyTorch, timm, Docker, MLflow |
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""></div>
 
@@ -147,13 +147,13 @@ I treat coding agents as a team, not as autocomplete. I write the spec and the a
 
 | When | Role | Where |
 |---|---|---|
-| Oct 2026 – now | **AI & Data Forward Deployed Engineer** (part-time) | Confidential (NDA) |
-| Oct 2025 – Oct 2026 | **AI & ML Engineer (Team Lead)** | BlueSense · USA (remote) |
-| Jul – Oct 2025 | AI & ML Intern | BlueSense |
-| Jul – Sep 2024 | Software & Data Engineering Intern | Istanbul Metropolitan Municipality, Smart City |
-| Jun – Aug 2024 | Software Engineering Intern | Likya Ofis Bilgisayar |
-| Nov 2023 – Dec 2025 | Founder | Barutcu Ltd (cross-border e-commerce) |
-| Nov 2022 – Jul 2025 | Instructor | BayAffluence |
+| Oct&nbsp;2026&nbsp;–&nbsp;now | **AI & Data Forward Deployed Engineer** (part-time) | Confidential (NDA) |
+| Oct&nbsp;2025&nbsp;–&nbsp;Oct&nbsp;2026 | **AI & ML Engineer (Team Lead)** | BlueSense · USA (remote) |
+| Jul&nbsp;–&nbsp;Oct&nbsp;2025 | AI & ML Intern | BlueSense |
+| Jul&nbsp;–&nbsp;Sep&nbsp;2024 | Software & Data Engineering Intern | Istanbul Metropolitan Municipality, Smart City |
+| Jun&nbsp;–&nbsp;Aug&nbsp;2024 | Software Engineering Intern | Likya Ofis Bilgisayar |
+| Nov&nbsp;2023&nbsp;–&nbsp;Dec&nbsp;2025 | Founder | Barutcu Ltd (cross-border e-commerce) |
+| Nov&nbsp;2022&nbsp;–&nbsp;Jul&nbsp;2025 | Instructor | BayAffluence |
 
 ## 🎓 Education and certifications
 
